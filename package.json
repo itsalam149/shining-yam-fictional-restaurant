@@ -23,7 +23,7 @@
     "gsap": "^3.12.7",
     "mini-svg-data-uri": "^1.4.4",
     "motion": "^12.4.4",
-    "next": "^15.5.7",
+    "next": "15.5.9",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "styled-components": "^6.1.15",
